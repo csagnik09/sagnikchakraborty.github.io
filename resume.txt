@@ -1,0 +1,39 @@
+Alex Morgan
+Data Analyst | Python | SQL | Automation
+
+Email: alex.morgan@email.com
+LinkedIn: https://www.linkedin.com
+GitHub: https://github.com
+
+Profile
+Data analyst with experience in reporting, dashboard development, automation, and business insights.
+Focused on building reliable workflows and translating complex data into clear recommendations.
+
+Core Skills
+- Python
+- SQL
+- Power BI
+- Pandas
+- Automation
+- Excel
+
+Experience
+Data Analyst | BrightPath Analytics | 2023 - Present
+- Built dashboards and reporting pipelines for business teams.
+- Automated recurring KPI reporting workflows.
+- Presented insights and recommendations to stakeholders.
+
+Business Analyst | Northline Solutions | 2021 - 2023
+- Gathered reporting requirements and defined business metrics.
+- Improved reporting accuracy using SQL and Excel.
+- Supported process optimization initiatives with analysis.
+
+Projects
+Sales Performance Dashboard
+- Created a dashboard to monitor regional trends and target attainment.
+
+Python Reporting Workflow
+- Automated weekly reporting by cleaning and merging datasets.
+
+Customer Churn Analysis
+- Identified churn drivers to support retention planning.
